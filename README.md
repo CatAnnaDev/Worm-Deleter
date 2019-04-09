@@ -1,10 +1,7 @@
-# Worm-Deleter dosen't work, because ? dunno
-Automatically deletes Worm from your inventory when its amount becomes over 250
+# Worm-Deleter
+Automatically deletes 200 of any worm from your inventory when its amount exceeds the 250.
 
 ### Proxy commands:
 * **wd** - Toggles the module off/on
-
-### Info:
-Deletes 200 Worms when triggered
 
 #Base code from Lambda11
